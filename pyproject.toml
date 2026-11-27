@@ -7,7 +7,7 @@ name = "ipyfuncs"
 dynamic = ["version"]
 description = "Kernel-side InteractiveShell services for kernel clients"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "Apache-2.0"
 authors = [{name = "Jeremy Howard", email = "github@jhoward.fastmail.fm"}]
 keywords = ['nbdev']
