@@ -31,3 +31,4 @@ version = {attr = "ipyfuncs.__version__"}
 include = ["ipyfuncs"]
 
 [tool.nbdev]
+to_meta = ["export"]
