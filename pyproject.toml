@@ -32,3 +32,4 @@ include = ["ipyfuncs"]
 
 [tool.nbdev]
 to_meta = ["export"]
+test_use_ipython = true
