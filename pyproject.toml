@@ -21,15 +21,22 @@ dependencies = ['fastcore>=2.1.18', 'ipython']
 Repository = "https://github.com/AnswerDotAI/ipyfuncs"
 Documentation = "https://AnswerDotAI.github.io/ipyfuncs/"
 
-[project.entry-points.nbdev]
-ipyfuncs = "ipyfuncs._modidx:d"
 
+[project.entry-points.fastship]
+ipyfuncs = "ipyfuncs._modidx:d"
 [tool.setuptools.dynamic]
 version = {attr = "ipyfuncs.__version__"}
 
 [tool.setuptools.packages.find]
 include = ["ipyfuncs"]
 
-[tool.nbdev]
-to_meta = ["export"]
-test_use_ipython = true
+[tool.fastship]
+to-meta = ["export"]
+test-use-ipython = true
+math = "dollars"
+title = "ipyfuncs"
+site-url = "https://AnswerDotAI.github.io/ipyfuncs"
+description = "Kernel-side InteractiveShell services for kernel clients"
+open-graph = true
+twitter-card = true
+toc = true
