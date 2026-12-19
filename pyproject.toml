@@ -4,7 +4,6 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ipyfuncs"
-dynamic = ["version"]
 description = "Kernel-side InteractiveShell services for kernel clients"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -16,6 +15,7 @@ classifiers = [
     "Programming Language :: Python :: 3 :: Only",
 ]
 dependencies = ['fastcore>=2.1.18', 'ipython']
+version = "0.0.2"
 
 [project.urls]
 Repository = "https://github.com/AnswerDotAI/ipyfuncs"
@@ -24,9 +24,6 @@ Documentation = "https://AnswerDotAI.github.io/ipyfuncs/"
 
 [project.entry-points.fastship]
 ipyfuncs = "ipyfuncs._modidx:d"
-[tool.setuptools.dynamic]
-version = {attr = "ipyfuncs.__version__"}
-
 [tool.setuptools.packages.find]
 include = ["ipyfuncs"]
 
